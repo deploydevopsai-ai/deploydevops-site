@@ -1,0 +1,9 @@
+{%- comment -%}
+  Privacy-friendly analytics via GoatCounter — no cookies, no consent banner.
+  Renders only when `goatcounter` is set in _config.yml. Sign up at
+  https://www.goatcounter.com/ , pick a code, then set `goatcounter: <code>`.
+{%- endcomment -%}
+{%- if site.goatcounter and site.goatcounter != "" -%}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+{%- endif -%}

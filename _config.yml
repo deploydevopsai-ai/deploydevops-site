@@ -5,6 +5,11 @@ baseurl: ""
 lang: en
 google_site_verification: wXhM41D2sYyOp77e5CYNLLEHia02rnRJVgFFvM7vaOc
 
+# Privacy-friendly analytics (GoatCounter) — no cookies, no consent banner.
+# Set to the code (subdomain) you pick at https://www.goatcounter.com/
+# e.g. "deploydevops" -> deploydevops.goatcounter.com. Empty = disabled.
+goatcounter: ""
+
 author:
   name: DeployDevOps
   url: https://deploydevops.github.io
